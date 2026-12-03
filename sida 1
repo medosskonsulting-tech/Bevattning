@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bevattningsritningar & Support</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:#333;
+    line-height:1.6;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1589923158776-cb4485d99fd6?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 30px;
+    background:#4CAF50;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:70px 0;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#2e7d32;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#f5f5f5;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#2e7d32;
+}
+
+.steps{
+    max-width:800px;
+    margin:auto;
+}
+
+.steps li{
+    margin-bottom:15px;
+    font-size:1.1rem;
+}
+
+.contact{
+    background:#f8f8f8;
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+    font-size:1.1rem;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <h1>Professionella Bevattningsritningar</h1>
+    <p>
+        Jag hjälper dig att planera ett effektivt och driftsäkert bevattningssystem med hjälp av Gardenas planeringsverktyg MyGarden.
+    </p>
+    <a href="#kontakt" class="btn">Begär offert</a>
+</section>
+
+<section class="container">
+    <h2>Varför anlita mig?</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Bevattningsritningar</h3>
+            <p>
+                Kompletta ritningar framtagna i Gardena MyGarden baserat på din tomt, gräsmatta och planteringar.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Materiallista</h3>
+            <p>
+                Du får en tydlig lista över vilka produkter och komponenter som behövs för installationen.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Orderhjälp</h3>
+            <p>
+                Jag hjälper dig att lägga beställningen så att du får rätt produkter från början.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Support</h3>
+            <p>
+                Frågor kring installation, drift eller felsökning? Jag finns tillgänglig för rådgivning och support.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <h2>Så fungerar det</h2>
+
+    <ol class="steps">
+        <li>Du skickar en tomtritning eller mått på området.</li>
+        <li>Jag projekterar bevattningen i Gardena MyGarden.</li>
+        <li>Du får ritning och komplett materiallista.</li>
+        <li>Jag hjälper till med beställning och support vid behov.</li>
+    </ol>
+</section>
+
+<section class="container contact" id="kontakt">
+    <h2>Kontakta mig</h2>
+
+    <p><strong>Telefon:</strong> 07X-XXX XX XX</p>
+    <p><strong>E-post:</strong> dinmail@adress.se</p>
+    <p><strong>Ort:</strong> Jönköping / Huskvarna</p>
+</section>
+
+<footer>
+    © 2026 Bevattningsritningar & Support | Gardena MyGarden
+</footer>
+
+</body>
+</html>
